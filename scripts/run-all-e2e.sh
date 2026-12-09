@@ -34,6 +34,7 @@ ALL_TESTS=(
     producer-generation-v2
     binary-roundtrip-v2
     producer-null-v2
+    compression-v2
     consumer-record-memory-v2
     consumer-record-memory-swoole-v2
     coroutine-consumer-stream-v2

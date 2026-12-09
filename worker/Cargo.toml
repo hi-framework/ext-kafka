@@ -32,6 +32,7 @@ kafka-vendored-tls = [
     "rdkafka/sasl",           # 链系统 libsasl2（Cyrus SASL，ABI 稳）
     "rdkafka/libz",           # 链系统 libz
     "rdkafka/curl",           # 链系统 libcurl（librdkafka 2.12 的 OAUTHBEARER OIDC 强制依赖 curl.h；ABI 稳）
+    "rdkafka/zstd",           # zstd 压缩：zstd-sys 静态编进 .so，运行时不依赖 libzstd
 ]
 
 [dependencies]
